@@ -3,6 +3,8 @@
 Dujiao-Next is a digital goods e-commerce platform. This repository contains the complete
 application: the Go backend, the customer storefront, and the admin panel.
 
+See the [presentation asset gallery](assets/presentation/README.md) for product screenshots and brand UI references.
+
 ## ❤️ Brand Partners (Sponsors)
 
 <table>
